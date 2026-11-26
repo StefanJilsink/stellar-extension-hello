@@ -1,0 +1,33 @@
+{
+  "name": "hello",
+  "publisher": "stefanjilsink",
+  "displayName": "Hello",
+  "version": "0.1.0",
+  "description": "Een voorbeeldextensie: één commando in ⌘P dat je begroet. Een startpunt voor je eigen extensie.",
+  "icon": "Hand",
+  "repository": "StefanJilsink/stellar-extension-hello",
+  "main": "main.mjs",
+  "engines": {
+    "stellar": ">=1.9.0"
+  },
+  "activation": [
+    "onCommand:hello.greet"
+  ],
+  "permissions": [],
+  "commands": [
+    {
+      "id": "hello.greet",
+      "title": "Hello: zeg hallo",
+      "icon": "Hand"
+    }
+  ],
+  "settings": [
+    {
+      "key": "hello.name",
+      "type": "text",
+      "label": "Naam",
+      "description": "Wie er begroet wordt.",
+      "default": "wereld"
+    }
+  ]
+}
