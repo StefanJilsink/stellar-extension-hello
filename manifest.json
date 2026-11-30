@@ -2,9 +2,9 @@
   "name": "hello",
   "publisher": "stefanjilsink",
   "displayName": "Hello",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Een voorbeeldextensie: één commando in ⌘P dat je begroet, met je naam uit de instellingen. Een startpunt voor je eigen extensie.",
-  "icon": "Hand",
+  "icon": "icon.png",
   "repository": "StefanJilsink/stellar-extension-hello",
   "main": "main.mjs",
   "engines": {
